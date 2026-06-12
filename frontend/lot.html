@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LOT詳細 — 電子データ WEB</title>
+  <script src="static/js/base.js"></script>
+  <script>window.DENSHI_BASE=denshiDetectBase();if(window.DENSHI_BASE){var _b=document.createElement("base");_b.href=window.DENSHI_BASE+"/";document.head.appendChild(_b);}</script>
+  <link rel="stylesheet" href="static/css/app.css">
+</head>
+<body>
+  <header class="app-header">
+    <a id="list-link" href="">← 一覧</a>
+    <h1 id="lot-title">LOT</h1>
+    <button type="button" id="btn-export">Excel出力</button>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>工程進捗</h2>
+      <table id="process-table">
+        <thead><tr><th>工程</th><th>状態</th><th>操作</th></tr></thead>
+        <tbody id="process-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="static/js/lot.js"></script>
+</body>
+</html>

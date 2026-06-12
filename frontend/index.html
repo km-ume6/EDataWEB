@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>電子データ WEB</title>
+
+  <script src="static/js/base.js"></script>
+  <script>window.DENSHI_BASE=denshiDetectBase();if(window.DENSHI_BASE){var _b=document.createElement("base");_b.href=window.DENSHI_BASE+"/";document.head.appendChild(_b);}</script>
+  <link rel="stylesheet" href="static/css/app.css">
+
+</head>
+
+<body>
+
+  <header class="app-header">
+
+    <h1>電子データ WEB</h1>
+
+    <span class="format-badge" id="current-format-badge">—</span>
+
+    <nav>
+
+      <button type="button" id="btn-new-lot">LOT新規</button>
+
+      <button type="button" id="btn-import">Excel取込</button>
+
+      <input type="file" id="import-file" accept=".xlsx" hidden>
+
+    </nav>
+
+  </header>
+
+
+
+  <main>
+
+    <section id="format-picker" class="card format-picker">
+      <h2>品種切替</h2>
+      <p class="muted small">EPCシリーズなど製品ごとにLOT一覧・測定項目・Excelレイアウトが異なります。</p>
+      <div id="format-tabs"></div>
+    </section>
+
+    <section id="alerts-section" class="card alerts hidden">
+
+      <h2>未完了アラート</h2>
+
+      <ul id="alerts-list"></ul>
+
+    </section>
+
+
+
+    <section class="card">
+
+      <h2 id="lots-section-title">LOT一覧</h2>
+
+      <table id="lots-table">
+
+        <thead>
+
+          <tr>
+
+            <th class="col-format hidden">品種</th>
+
+            <th>LOT №</th>
+
+            <th>品番</th>
+
+            <th>スライス</th>
+
+            <th>検査</th>
+
+            <th>操作</th>
+
+          </tr>
+
+        </thead>
+
+        <tbody id="lots-body"></tbody>
+
+      </table>
+
+      <p id="lots-empty" class="muted">LOTがありません。「LOT新規」で登録してください。</p>
+
+    </section>
+
+  </main>
+
+
+
+  <dialog id="dialog-new-lot">
+
+    <form id="form-new-lot">
+
+      <h3>LOT新規登録</h3>
+      <p class="muted small">バーコードリーダ利用時: Enterで次の項目へ移動します。登録は「登録」ボタンのみ。</p>
+
+      <p class="format-lock muted small">登録品種: <strong id="new-lot-format-label">—</strong></p>
+      <input type="hidden" name="format_code" id="format-code-input">
+
+      <label class="hidden" aria-hidden="true">品種（フォーマット）
+        <select id="format-select"></select>
+      </label>
+
+      <label>LOT № <input name="lot_no" required></label>
+
+      <label>品番 <input name="product_code" placeholder="NY6T04335M6acPF"></label>
+
+      <label>製造指示書№ <input name="instruction_no" id="instruction-no"></label>
+
+      <label>ユーザー名 <input name="customer_name" value="日本ガイシ"></label>
+
+      <label>伝票No <input name="process_slip_no" placeholder="平坦度は先頭6文字でLOT照合"></label>
+
+      <menu>
+
+        <button type="button" id="btn-cancel-lot">キャンセル</button>
+
+        <button type="button" id="btn-register-lot">登録</button>
+
+      </menu>
+
+    </form>
+
+  </dialog>
+
+
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="static/js/app.js"></script>
+
+</body>
+
+</html>
+

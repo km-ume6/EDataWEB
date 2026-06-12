@@ -1,0 +1,92 @@
+INFO:     127.0.0.1:56444 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     192.168.2.42:64805 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.2.42:64805 - "GET /static/css/app.css HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54011 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54011 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54011 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.2.42:64805 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54011 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:64805 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54011 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54723 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58208 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58208 - "GET /static/css/app.css HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57852 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57852 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57852 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.2.42:58208 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57852 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58208 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57852 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58208 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58143 - "GET / HTTP/1.1" 200 OK
+INFO:     192.168.2.42:52360 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:58143 - "GET /static/css/app.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:58143 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58143 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:52360 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:58143 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:52360 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:55112 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:61355 - "GET /lot?id=5&format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:61355 - "GET /static/css/app.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:62506 - "GET /static/js/lot.js HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /?format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:62506 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:61355 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:61355 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /lot?id=6&format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /process?lot=6&process=kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /static/js/process.js HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /api/lots/6/process/kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:61355 - "GET /api/lots/6/transparency HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62506 - "GET /api/lots/6/flatness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60840 - "GET /api/lots/6/thickness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /lot?id=6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /static/css/app.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:59347 - "GET /static/js/lot.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:59347 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /?format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:59347 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:51740 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59347 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50545 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:51740 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60235 - "GET /lot?id=6&format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60235 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60235 - "GET /process?lot=6&process=kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60235 - "GET /static/js/process.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:60235 - "GET /api/lots/6/process/kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62590 - "GET /api/lots/6/transparency HTTP/1.1" 200 OK
+INFO:     192.168.2.42:57219 - "GET /api/lots/6/flatness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:60235 - "GET /api/lots/6/thickness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /lot?id=6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /process?lot=6&process=slice HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /api/lots/6/process/slice HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /lot?id=6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50286 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62849 - "GET /process?lot=6&process=kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62849 - "GET /api/lots/6/process/kensa HTTP/1.1" 200 OK
+INFO:     192.168.2.42:54801 - "GET /api/lots/6/transparency HTTP/1.1" 200 OK
+INFO:     192.168.2.42:49666 - "GET /api/lots/6/flatness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:62849 - "GET /api/lots/6/thickness HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59104 - "GET /?format=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59104 - "GET /static/css/app.css HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:50135 - "GET /static/js/app.js HTTP/1.1" 304 Not Modified
+INFO:     192.168.2.42:50135 - "GET /api/formats HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59104 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     192.168.2.42:50135 - "GET /api/formats/grouped HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59104 - "GET /api/lots?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:50135 - "GET /api/alerts?format_code=EPC028-01 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59649 - "GET /api/lots/5 HTTP/1.1" 200 OK
+INFO:     192.168.2.42:59104 - "GET /api/lots/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55267 - "GET /api/lots HTTP/1.1" 200 OK

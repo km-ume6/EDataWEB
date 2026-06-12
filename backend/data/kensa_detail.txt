@@ -1,0 +1,75 @@
+﻿R8 C='過不足数' gray=None | K=None
+R9 C='投入数' gray=None | K='不良数'
+R10 C='=ラップ!Y23' gray=None | K='=SUM(N10:BF10)'
+R11 C=None gray=None | K='=SUM(N11:BF11)'
+R12 C='測定項目' gray=None | K='規格値'
+R13 C='Diameter' gray=None | K=200
+R14 C='notch depth' gray=False | K=1.125
+R15 C='notch angle' gray=False | K=90
+R16 C='OF' gray=None | K=14
+R17 C='FOF' gray=None | K=14
+R18 C='TV5' gray=None | K=535
+R22 C=None gray=None | K='=MAX(W19:AZ23)'
+R23 C=None gray=None | K='=MAX($W$19:$AZ$23)'
+R24 C='Surface cut' gray=None | K='170°'
+R26 C='notch' gray=None | K='X'
+R27 C='SOF' gray=None | K=270
+R28 C='TOF' gray=None | K='Left'
+R29 C='FOF' gray=None | K='Right'
+R30 C='表面粗さ' gray=None | K='Rrms'
+R31 C='Curie (DTA)' gray=None | K=1131.5
+R32 C='極性' gray=None | K='極性確認'
+R33 C='クロスニコル検査' gray=None | K=None
+R34 C='透過率' gray=None | K=17.5
+R35 C='Tra.〔％〕＠365nm <2.0' gray=None | K='R面'
+R36 C='裏面粗さ' gray=False | K='Ra'
+R37 C='体積抵抗率' gray=None | K='Max'
+R38 C='×1010\u3000Ω・cm' gray=None | K='Min'
+R39 C='体積導電率' gray=False | K='Max'
+R40 C='×10-10S/cm' gray=False | K='Min'
+R41 C='Flatness' gray=None | K=None
+R42 C=None gray=None | K='TTV'
+R43 C='5×5' gray=None | K='LTV'
+R44 C='外周1㎜除外' gray=None | K='PLTV'
+R45 C=None gray=None | K='Bow'
+R46 C=None gray=None | K='WARP'
+R47 C=None gray=None | K='TIR'
+R48 C=None gray=False | K='LTIR'
+R49 C='最終検査' gray=None | K='投入総数'
+R50 C='合格' gray=None | K='=$C$10'
+--- R9 defect headers ---
+C 投入数
+G 良品数
+K 不良数
+N ﾜﾚ
+Q ｸﾗｯｸ
+T ｶｹﾁｯﾌﾟ
+W ﾗｯﾌﾟｷｽﾞ
+Z ｽﾘｷｽﾞ
+AC Rｷｽﾞ
+AF RRｷｽﾞ
+AI Rｽﾘｷｽﾞ
+AL ｷｽﾞ
+AO 厚み
+AR 平坦度
+AU その他
+AX 余り
+BG 2026-05-26 15:00:00
+--- R49 defect headers ---
+C 最終検査
+K 投入総数
+O 検査総数
+S 最終良品数
+W ｸﾗｯｸ
+Z ｶｹ
+AC ｷｽﾞ
+AF ラップキズ
+AI Rﾗｯﾌﾟ
+AL Rｷｽﾞ
+AO Rｼﾐ
+AR 汚れ
+AU 平坦度不良
+AX 透過率
+BA Hﾐｽ
+BD 品質用
+BG 検査担当者

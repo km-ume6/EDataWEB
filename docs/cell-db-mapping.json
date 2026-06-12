@@ -1,0 +1,776 @@
+{
+  "format_version": "NGK028-02",
+  "format_version_id": "v1",
+  "source_file": "共有ファイル　NGK028-02.xlsx",
+  "processes": [
+    {
+      "process_code": "加工依頼",
+      "process_name": "加工依頼",
+      "sheet_name": "加工依頼",
+      "sort_order": 1,
+      "depends_on": null,
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書No.",
+          "label_cell": "E4",
+          "value_cell": "G4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "Lot No.",
+          "label_cell": "A7",
+          "value_cell": "B7"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票No.",
+          "label_cell": "A8",
+          "value_cell": "B8"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "円筒記録",
+      "process_name": "円筒記録",
+      "sheet_name": "円筒記録",
+      "sort_order": 2,
+      "depends_on": "加工依頼",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "スライス",
+      "process_name": "スライス",
+      "sheet_name": "スライス",
+      "sort_order": 3,
+      "depends_on": "円筒記録",
+      "header_fields": [
+        {
+          "label_cell": "C5",
+          "value_cell": "L5",
+          "db_field": "lot_no",
+          "label": "LOT №"
+        },
+        {
+          "label_cell": "C3",
+          "value_cell": "L3",
+          "db_field": "instruction_no",
+          "label": "製造指示書№"
+        },
+        {
+          "label_cell": "C4",
+          "value_cell": "L4",
+          "db_field": "customer_name",
+          "label": "ユーザー名"
+        }
+      ],
+      "measurements": [],
+      "required_fields": [
+        "lot_no",
+        "instruction_no",
+        "product_code"
+      ]
+    },
+    {
+      "process_code": "ﾍﾞﾍﾞﾘﾝｸﾞ",
+      "process_name": "ﾍﾞﾍﾞﾘﾝｸﾞ",
+      "sheet_name": "ﾍﾞﾍﾞﾘﾝｸﾞ",
+      "sort_order": 4,
+      "depends_on": "スライス",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        },
+        {
+          "db_field": "product_code",
+          "label": "砥石製品番号",
+          "label_cell": "M13",
+          "value_cell": "T13"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "black処理",
+      "process_name": "Black処理",
+      "sheet_name": "Black処理",
+      "sort_order": 5,
+      "depends_on": "ﾍﾞﾍﾞﾘﾝｸﾞ",
+      "header_fields": [
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C3",
+          "value_cell": "J3"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "ｴｯｼﾞﾎﾟﾘｯｼｭ",
+      "process_name": "ｴｯｼﾞﾎﾟﾘｯｼｭ",
+      "sheet_name": "ｴｯｼﾞﾎﾟﾘｯｼｭ",
+      "sort_order": 6,
+      "depends_on": "Black処理",
+      "header_fields": [
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "D4",
+          "value_cell": "N4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "D5",
+          "value_cell": "N5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "D6",
+          "value_cell": "N6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "ラップ",
+      "process_name": "ラップ",
+      "sheet_name": "ラップ",
+      "sort_order": 7,
+      "depends_on": "ｴｯｼﾞﾎﾟﾘｯｼｭ",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "グラインダー",
+      "process_name": "グラインダー",
+      "sheet_name": "グラインダー",
+      "sort_order": 8,
+      "depends_on": "ラップ",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "cmp",
+      "process_name": "CMP",
+      "sheet_name": "CMP",
+      "sort_order": 9,
+      "depends_on": "グラインダー",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "洗浄",
+      "process_name": "洗浄",
+      "sheet_name": "洗浄",
+      "sort_order": 10,
+      "depends_on": "CMP",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "検査",
+      "process_name": "検査",
+      "sheet_name": "検査",
+      "sort_order": 11,
+      "depends_on": "洗浄",
+      "header_fields": [
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "C3",
+          "value_cell": "M3"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "C4",
+          "value_cell": "M4"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "C5",
+          "value_cell": "M5"
+        },
+        {
+          "db_field": "mat_no",
+          "label": "Mat №",
+          "label_cell": "C6",
+          "value_cell": "M6"
+        },
+        {
+          "db_field": "product_code",
+          "label": "品番",
+          "label_cell": "C7",
+          "value_cell": "M7"
+        },
+        {
+          "db_field": "overage_shortage",
+          "label": "過不足数",
+          "label_cell": "C8",
+          "value_cell": "M8"
+        },
+        {
+          "db_field": "input_qty",
+          "label": "投入数",
+          "label_cell": "C9",
+          "value_cell": "G9"
+        },
+        {
+          "db_field": "good_qty",
+          "label": "良品数",
+          "label_cell": "G9",
+          "value_cell": "K9"
+        },
+        {
+          "db_field": "defect_qty",
+          "label": "不良数",
+          "label_cell": "K9",
+          "value_cell": "N9"
+        }
+      ],
+      "measurements": [
+        {
+          "db_field": "diameter",
+          "display_name": "Diameter",
+          "name_cell": "C13",
+          "spec_cell": "K13",
+          "tolerance_cell": "P13",
+          "value_cell": "G13",
+          "result_cell": "I13",
+          "row": 13,
+          "spec_value": 150,
+          "tolerance": 0.2
+        },
+        {
+          "db_field": "of",
+          "display_name": "OF",
+          "name_cell": "C14",
+          "spec_cell": "K14",
+          "tolerance_cell": "P14",
+          "value_cell": "G14",
+          "result_cell": "I14",
+          "row": 14,
+          "spec_value": 47.5,
+          "tolerance": 1
+        },
+        {
+          "db_field": "sof",
+          "display_name": "SOF",
+          "name_cell": "C15",
+          "spec_cell": "K15",
+          "tolerance_cell": "P15",
+          "value_cell": "G15",
+          "result_cell": "I15",
+          "row": 15,
+          "spec_value": 12,
+          "tolerance": 2
+        },
+        {
+          "db_field": "tof",
+          "display_name": "TOF",
+          "name_cell": "C16",
+          "spec_cell": "K16",
+          "tolerance_cell": "P16",
+          "value_cell": "G16",
+          "result_cell": "I16",
+          "row": 16,
+          "spec_value": 12,
+          "tolerance": 2
+        },
+        {
+          "db_field": "fof",
+          "display_name": "FOF",
+          "name_cell": "C17",
+          "spec_cell": "K17",
+          "tolerance_cell": "P17",
+          "value_cell": "G17",
+          "result_cell": "I17",
+          "row": 17,
+          "spec_value": 12,
+          "tolerance": 2
+        },
+        {
+          "db_field": "tv5",
+          "display_name": "TV5",
+          "name_cell": "C18",
+          "spec_cell": "K18",
+          "tolerance_cell": "P18",
+          "value_cell": "G18",
+          "result_cell": "I18",
+          "row": 18,
+          "spec_value": 350,
+          "tolerance": 20
+        },
+        {
+          "db_field": "surface_cut",
+          "display_name": "Surface cut",
+          "name_cell": "C24",
+          "spec_cell": "K24",
+          "tolerance_cell": "P24",
+          "value_cell": "G24",
+          "result_cell": "I24",
+          "row": 24,
+          "spec_value": "43°",
+          "tolerance": null
+        },
+        {
+          "db_field": "of",
+          "display_name": "OF",
+          "name_cell": "C26",
+          "spec_cell": "K26",
+          "tolerance_cell": "P26",
+          "value_cell": "G26",
+          "result_cell": "I26",
+          "row": 26,
+          "spec_value": "X",
+          "tolerance": null
+        },
+        {
+          "db_field": "sof",
+          "display_name": "SOF",
+          "name_cell": "C27",
+          "spec_cell": "K27",
+          "tolerance_cell": "P27",
+          "value_cell": "G27",
+          "result_cell": "I27",
+          "row": 27,
+          "spec_value": 270,
+          "tolerance": null
+        },
+        {
+          "db_field": "tof",
+          "display_name": "TOF",
+          "name_cell": "C28",
+          "spec_cell": "K28",
+          "tolerance_cell": "P28",
+          "value_cell": "G28",
+          "result_cell": "I28",
+          "row": 28,
+          "spec_value": 90,
+          "tolerance": null
+        },
+        {
+          "db_field": "fof",
+          "display_name": "FOF",
+          "name_cell": "C29",
+          "spec_cell": "K29",
+          "tolerance_cell": "P29",
+          "value_cell": "G29",
+          "result_cell": "I29",
+          "row": 29,
+          "spec_value": 180,
+          "tolerance": null
+        },
+        {
+          "db_field": "表面粗さ",
+          "display_name": "表面粗さ",
+          "name_cell": "C30",
+          "spec_cell": "K30",
+          "tolerance_cell": "P30",
+          "value_cell": "G30",
+          "result_cell": "I30",
+          "row": 30,
+          "spec_value": "Rrms",
+          "tolerance": 0.35
+        },
+        {
+          "db_field": "curie__dta",
+          "display_name": "Curie (DTA)",
+          "name_cell": "C31",
+          "spec_cell": "K31",
+          "tolerance_cell": "P31",
+          "value_cell": "G31",
+          "result_cell": "I31",
+          "row": 31,
+          "spec_value": 601,
+          "tolerance": null
+        },
+        {
+          "db_field": "極性",
+          "display_name": "極性",
+          "name_cell": "C32",
+          "spec_cell": "K32",
+          "tolerance_cell": "P32",
+          "value_cell": "G32",
+          "result_cell": "I32",
+          "row": 32,
+          "spec_value": "極性確認",
+          "tolerance": "+"
+        },
+        {
+          "db_field": "クロスニコル検査",
+          "display_name": "クロスニコル検査",
+          "name_cell": "C33",
+          "spec_cell": "K33",
+          "tolerance_cell": "P33",
+          "value_cell": "G33",
+          "result_cell": "I33",
+          "row": 33,
+          "spec_value": null,
+          "tolerance": null
+        },
+        {
+          "db_field": "透過率",
+          "display_name": "透過率",
+          "name_cell": "C34",
+          "spec_cell": "K34",
+          "tolerance_cell": "P34",
+          "value_cell": "G34",
+          "result_cell": "I34",
+          "row": 34,
+          "spec_value": 17.5,
+          "tolerance": null
+        },
+        {
+          "db_field": "tra_____365nm__2_0",
+          "display_name": "Tra.〔％〕＠365nm <2.0",
+          "name_cell": "C35",
+          "spec_cell": "K35",
+          "tolerance_cell": "P35",
+          "value_cell": "G35",
+          "result_cell": "I35",
+          "row": 35,
+          "spec_value": "R面",
+          "tolerance": null
+        },
+        {
+          "db_field": "裏面粗さ",
+          "display_name": "裏面粗さ",
+          "name_cell": "C36",
+          "spec_cell": "K36",
+          "tolerance_cell": "P36",
+          "value_cell": "G36",
+          "result_cell": "I36",
+          "row": 36,
+          "spec_value": "Ra",
+          "tolerance": "～"
+        },
+        {
+          "db_field": "体積抵抗率",
+          "display_name": "体積抵抗率",
+          "name_cell": "C37",
+          "spec_cell": "K37",
+          "tolerance_cell": "P37",
+          "value_cell": "G37",
+          "result_cell": "I37",
+          "row": 37,
+          "spec_value": "Max",
+          "tolerance": null
+        },
+        {
+          "db_field": "1009_ω_cm",
+          "display_name": "×1009　Ω・cm",
+          "name_cell": "C38",
+          "spec_cell": "K38",
+          "tolerance_cell": "P38",
+          "value_cell": "G38",
+          "result_cell": "I38",
+          "row": 38,
+          "spec_value": "Min",
+          "tolerance": null
+        },
+        {
+          "db_field": "体積導電率",
+          "display_name": "体積導電率",
+          "name_cell": "C39",
+          "spec_cell": "K39",
+          "tolerance_cell": "P39",
+          "value_cell": "G39",
+          "result_cell": "I39",
+          "row": 39,
+          "spec_value": "Max",
+          "tolerance": null
+        },
+        {
+          "db_field": "10_09s_cm",
+          "display_name": "×10-09S/cm",
+          "name_cell": "C40",
+          "spec_cell": "K40",
+          "tolerance_cell": "P40",
+          "value_cell": "G40",
+          "result_cell": "I40",
+          "row": 40,
+          "spec_value": "Min",
+          "tolerance": null
+        },
+        {
+          "db_field": "flatness",
+          "display_name": "Flatness",
+          "name_cell": "C41",
+          "spec_cell": "K41",
+          "tolerance_cell": "P41",
+          "value_cell": "G41",
+          "result_cell": "I41",
+          "row": 41,
+          "spec_value": null,
+          "tolerance": null
+        },
+        {
+          "db_field": "5_5",
+          "display_name": "5×5",
+          "name_cell": "C43",
+          "spec_cell": "K43",
+          "tolerance_cell": "P43",
+          "value_cell": "G43",
+          "result_cell": "I43",
+          "row": 43,
+          "spec_value": "LTV",
+          "tolerance": "≦"
+        },
+        {
+          "db_field": "外周3_除外",
+          "display_name": "外周3㎜除外",
+          "name_cell": "C44",
+          "spec_cell": "K44",
+          "tolerance_cell": "P44",
+          "value_cell": "G44",
+          "result_cell": "I44",
+          "row": 44,
+          "spec_value": "PLTV",
+          "tolerance": "≧"
+        },
+        {
+          "db_field": "最終検査",
+          "display_name": "最終検査",
+          "name_cell": "C47",
+          "spec_cell": "K47",
+          "tolerance_cell": "P47",
+          "value_cell": "G47",
+          "result_cell": "I47",
+          "row": 47,
+          "spec_value": "投入総数",
+          "tolerance": null
+        }
+      ],
+      "required_fields": [
+        "lot_no",
+        "product_code",
+        "input_qty",
+        "good_qty",
+        "diameter",
+        "of",
+        "sof",
+        "tof",
+        "fof"
+      ]
+    },
+    {
+      "process_code": "エッジｒ測定",
+      "process_name": "エッジＲ測定",
+      "sheet_name": "エッジＲ測定",
+      "sort_order": 12,
+      "depends_on": "検査",
+      "header_fields": [
+        {
+          "db_field": "instruction_no",
+          "label": "製造指示書№",
+          "label_cell": "A3",
+          "value_cell": "K3"
+        },
+        {
+          "db_field": "customer_name",
+          "label": "ユーザー名",
+          "label_cell": "A4",
+          "value_cell": "K4"
+        },
+        {
+          "db_field": "lot_no",
+          "label": "LOT №",
+          "label_cell": "A5",
+          "value_cell": "K5"
+        },
+        {
+          "db_field": "process_slip_no",
+          "label": "工程伝票№",
+          "label_cell": "A6",
+          "value_cell": "K6"
+        }
+      ],
+      "measurements": [],
+      "required_fields": []
+    },
+    {
+      "process_code": "管理表",
+      "process_name": "№管理表",
+      "sheet_name": "№管理表",
+      "sort_order": 13,
+      "depends_on": "エッジＲ測定",
+      "header_fields": [],
+      "measurements": [],
+      "required_fields": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+body { font-family: "Yu Gothic UI", Meiryo, sans-serif; margin: 1.5rem; }
+h1 { font-size: 1.3rem; border-bottom: 2px solid #1a5fb4; padding-bottom: 0.3rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid #999; padding: 0.4rem 0.6rem; }
+th { background: #e8ecf2; }
+.ok { color: #2ec27e; font-weight: bold; }
+.ng { color: #e01b24; font-weight: bold; }
+.no-print { margin-bottom: 1rem; }
+.report-block { margin: 1.5rem 0; }
+.report-meta { font-size: 0.9rem; color: #444; margin: 0.25rem 0 0.75rem; }
+.muted { color: #666; }
+.error { color: #c01c28; }
+
+table.flatness-grid { table-layout: fixed; }
+table.flatness-grid th,
+table.flatness-grid td { text-align: center; vertical-align: middle; }
+table.flatness-grid .flatness-side {
+  width: 6rem;
+  background: #f4f6f9;
+  font-weight: bold;
+  line-height: 1.35;
+}
+table.flatness-grid .flatness-side .sub { font-size: 0.75rem; font-weight: normal; }
+table.flatness-grid .metric-name { text-align: left; width: 4.5rem; background: #fafbfc; }
+table.flatness-grid .spec { width: 4.5rem; }
+table.flatness-grid .unit { width: 3rem; }
+table.flatness-grid .num { font-variant-numeric: tabular-nums; }
+table.flatness-grid .lot-max { font-weight: bold; background: #fffef5; }
+table.flatness-grid .pos-group { background: #e8ecf2; }
+table.flatness-grid tr.pos-hint th { font-size: 0.7rem; font-weight: normal; color: #555; padding: 0.15rem; }
+table.flatness-grid .pf { width: 3rem; }
+.flatness-date { margin-top: 0.5rem; font-size: 0.95rem; }
+
+@media print {
+  .no-print { display: none; }
+}

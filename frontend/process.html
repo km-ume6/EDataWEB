@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>工程入力 — 電子データ WEB</title>
+  <script src="static/js/base.js"></script>
+  <script>window.DENSHI_BASE=denshiDetectBase();if(window.DENSHI_BASE){var _b=document.createElement("base");_b.href=window.DENSHI_BASE+"/";document.head.appendChild(_b);}</script>
+  <link rel="stylesheet" href="static/css/app.css">
+</head>
+<body>
+  <header class="app-header">
+    <a id="back-link" href="/">← LOT</a>
+    <h1 id="process-title">工程入力</h1>
+    <span id="status-badge" class="badge">draft</span>
+  </header>
+
+  <main>
+    <p id="gate-message" class="error hidden"></p>
+    <div id="epc044-layout-banner" class="card hidden">
+      <h3>EPC044-01 検査レイアウト</h3>
+      <p class="muted small">Excel検査シートと同じ順序（受入前不良 → 測定項目 → 平坦度 → 検査工程不良）で帳票表示します。</p>
+      <p><a id="epc044-report-link" href="#" target="_blank">検査帳票（レイアウト確認）</a></p>
+    </div>
+    <form id="process-form" class="card">
+      <div id="header-fields"></div>
+      <div id="qty-fields" class="hidden">
+        <h3>数量</h3>
+        <label>投入数 <input type="number" name="input_qty" min="0"></label>
+        <label>良品数 <input type="number" name="good_qty" min="0"></label>
+        <label>不良数 <input type="number" name="defect_qty" min="0"></label>
+      </div>
+      <div id="measurements-block" class="hidden">
+        <h3>測定項目（検査DB）</h3>
+        <table class="data" id="measurements-table">
+          <thead>
+            <tr><th>項目</th><th>規格</th><th>許容</th><th>実測値</th><th>合否</th></tr>
+          </thead>
+          <tbody id="measurements-body"></tbody>
+        </table>
+      </div>
+      <div id="thickness-block" class="card hidden">
+        <h3>TV5 — 厚さ（外注厚み粗さDB）</h3>
+        <p class="muted small">VBAと同じ <strong>外注厚み粗さDB</strong>。LOTNo＝伝票No（先頭6文字含む）で検索。測定位置→①〜⑤、測定回数→№1〜№5。</p>
+        <p id="thickness-message" class="muted"></p>
+        <table class="data" id="thickness-table">
+          <thead>
+            <tr><th></th><th>①</th><th>②</th><th>③</th><th>④</th><th>⑤</th><th>∦</th><th>Max</th><th>合否</th></tr>
+          </thead>
+          <tbody id="thickness-body"></tbody>
+        </table>
+      </div>
+      <div id="transparency-block" class="card hidden">
+        <h3>透過率（外部DB・参照）</h3>
+        <p class="muted small">VBAと同じ <strong>透過率DB</strong>（Practice）。検索キーは列 <strong>LotNumber</strong>（伝票No を優先、未入力時は LOT №）。</p>
+        <p id="transparency-message" class="muted"></p>
+        <p id="transparency-meta" class="small"></p>
+        <table class="data" id="transparency-summary-table">
+          <thead>
+            <tr><th>測定位置</th><th>規格</th><th>単位</th><th>実測</th><th>合否</th></tr>
+          </thead>
+          <tbody id="transparency-summary-body"></tbody>
+        </table>
+        <div id="transparency-history-wrap" class="hidden">
+          <h4>履歴（日付降順）</h4>
+          <table class="data" id="transparency-history-table">
+            <thead>
+              <tr><th>製造指示書No</th><th>中央</th><th>OF</th><th>R</th><th>日付</th></tr>
+            </thead>
+            <tbody id="transparency-history-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div id="flatness-block" class="card hidden">
+        <h3>平坦度（外部DB・参照）</h3>
+        <p class="muted small">平坦度DBの「LOT番号」は<strong>伝票Noの先頭6文字</strong>で照合します（例: 伝票No <code>777777</code> → <code>777777-1</code>, <code>777777-2</code> …）。</p>
+        <p id="flatness-message" class="muted"></p>
+        <table class="data" id="flatness-summary-table">
+          <thead>
+            <tr><th>項目</th><th>規格</th><th>単位</th><th>集計</th><th>LOT代表値</th><th>合否</th></tr>
+          </thead>
+          <tbody id="flatness-summary-body"></tbody>
+        </table>
+        <h4>抽出ハイライト（古い順4件）</h4>
+        <table class="data" id="flatness-highlight-table">
+          <thead>
+            <tr><th>区分</th><th>No</th><th>TTV</th><th>LTV5</th><th>PWI</th><th>Bow</th><th>Warp</th></tr>
+          </thead>
+          <tbody id="flatness-highlight-body"></tbody>
+        </table>
+      </div>
+      <label>担当者 <input name="operator_name"></label>
+      <div class="actions">
+        <button type="button" id="btn-draft">下書き保存</button>
+        <button type="submit" id="btn-complete">完了登録</button>
+        <a id="report-link" href="#" target="_blank">帳票ビュー</a>
+      </div>
+    </form>
+  </main>
+  <div id="toast" class="toast hidden"></div>
+  <script src="static/js/process.js"></script>
+</body>
+</html>

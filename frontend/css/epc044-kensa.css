@@ -1,0 +1,44 @@
+.sheet-title { margin: 1rem 0; }
+.sheet-title h1 { font-size: 1.2rem; margin: 0 0 0.25rem; border: none; }
+.sheet-title .subtitle { margin: 0; color: #444; }
+
+.epc044-header th { width: 8rem; }
+
+.report-block { margin: 1.25rem 0; }
+.report-block h2 { font-size: 1.05rem; margin: 0 0 0.5rem; border-bottom: 1px solid #ccc; padding-bottom: 0.25rem; }
+
+.table-scroll { overflow-x: auto; }
+
+.qty-defect-table { font-size: 0.82rem; min-width: 960px; }
+.qty-defect-table th, .qty-defect-table td { white-space: nowrap; }
+
+.measure-sheet .source { font-size: 0.85rem; color: #555; min-width: 5rem; }
+.measure-sheet .section-row td { background: #f0f4fa; font-weight: 600; }
+.measure-sheet .tv5-head th { background: #eef2f8; font-size: 0.85rem; }
+.measure-sheet .tv5-data th.tv5-pos { background: #fafbfc; }
+
+
+.footnote { margin-top: 2rem; }
+
+.wafer-package-table { font-size: 0.85rem; min-width: 720px; }
+.wafer-package-table .side-label { background: #f0f4fa; vertical-align: middle; }
+.wafer-package-table .sub { font-weight: normal; font-size: 0.8rem; color: #555; }
+.wafer-package-table .range .tilde { margin: 0 0.35rem; color: #888; }
+
+.shipping-table { font-size: 0.9rem; max-width: 42rem; }
+.shipping-table th,
+.shipping-table td { text-align: center; padding: 0.45rem 0.75rem; }
+.shipping-table .round-col,
+.shipping-table .round-label { background: #f0f4fa; white-space: nowrap; width: 5rem; }
+.shipping-table thead tr:first-child th { background: #eef2f8; }
+.shipping-table .unit-row th.unit { background: #fafbfc; font-weight: normal; font-size: 0.82rem; color: #666; }
+.shipping-table .num { min-width: 5.5rem; }
+.shipping-table .ship-staff-row th { background: #f0f4fa; text-align: left; }
+.shipping-table .staff-cell { text-align: left; }
+
+.signoff-table { font-size: 0.82rem; min-width: 960px; }
+.signoff-table th { background: #f0f4fa; white-space: nowrap; font-size: 0.78rem; }
+.signoff-table td { min-width: 5rem; text-align: center; }
+
+.report-nav { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+.report-nav button { padding: 0.35rem 0.75rem; }
